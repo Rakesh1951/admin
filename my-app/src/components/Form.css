@@ -1,0 +1,206 @@
+/* === Full Page Centering === */
+.split-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  width: 100vw;
+  background: #f9fafb;
+}
+
+/* === Card Layout === */
+.auth-card {
+  display: flex;
+  width: 900px;
+  height: 600px;
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.15);
+  overflow: hidden;
+}
+
+/* Left Section (Image) */
+.form-left {
+  flex: 1;
+  background: #f3f4f6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.left-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Right Section (Form) */
+.form-right {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 2rem;
+  justify-content: space-between; /* logo top, form middle, link bottom */
+  align-items: center;
+}
+
+/* Branding */
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.brand-logo {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+  mix-blend-mode: multiply; /* try: screen, overlay, soft-light */
+  opacity: 0.9; /* optional for softer effect */
+}
+
+
+.brand-name {
+  font-size: 28px;
+  font-weight: 700;
+  color: #1f2937;
+}
+
+/* Form Area */
+.form-content {
+  width: 100%;
+  max-width: 350px;
+}
+
+.form-welcome {
+  text-align: center;
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: #111827;
+}
+
+.form-desc {
+  text-align: center;
+  font-size: 14px;
+  color: #6b7280;
+  margin-bottom: 1.5rem;
+}
+
+/* Inputs */
+.form-group {
+  margin-bottom: 1.25rem;
+}
+
+.form-group label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #374151;
+  margin-bottom: 0.5rem;
+  display: block;
+}
+
+.input-wrapper {
+  position: relative;
+}
+
+.input-wrapper input {
+  width: 100%;
+  padding: 0.75rem 2.5rem 0.75rem 0.75rem;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.input-wrapper input:focus {
+  border-color: #3b82f6;
+}
+
+.input-icon {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+/* Error */
+.error-box {
+  color: #b91c1c;
+  font-size: 14px;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+/* Button */
+.signin-btn {
+  width: 100%;
+  background-color: #3b82f6;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 0.75rem;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.signin-btn:hover:not(:disabled) {
+  background-color: #2563eb;
+}
+
+.signin-btn:disabled {
+  background-color: #9ca3af;
+  cursor: not-allowed;
+}
+
+/* Options */
+.options {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  margin-top: 1rem;
+  color: #374151;
+}
+
+.options a {
+  color: #3b82f6;
+  text-decoration: none;
+}
+
+.options a:hover {
+  text-decoration: underline;
+}
+
+/* Switch */
+.create {
+  text-align: center;
+  font-size: 14px;
+  margin-top: 1rem;
+}
+
+.link-text {
+  cursor: pointer;
+  color: #3b82f6;
+  font-weight: 500;
+  text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .auth-card {
+    flex-direction: column;
+    width: 95%;
+    height: auto;
+  }
+
+  .form-left {
+    height: 200px;
+  }
+
+  .form-right {
+    padding: 1.5rem;
+  }
+}

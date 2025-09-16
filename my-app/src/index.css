@@ -1,0 +1,99 @@
+/* Global reset & font */
+:root {
+  --primary: #3b82f6;
+  --primary-dark: #2563eb;
+  --success: #10b981;
+  --danger: #ef4444;
+  --gray: #6b7280;
+  --light: #f9fafc;
+  --dark: #1f2937;
+
+  font-family: "Inter", system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color: var(--dark);
+  background-color: var(--light);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Links */
+a {
+  font-weight: 500;
+  color: var(--primary);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+a:hover {
+  color: var(--primary-dark);
+}
+
+/* Body layout */
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #eef2f7, #cfd9e8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Headings */
+h1, h2, h3, h4, h5 {
+  margin: 0;
+  font-weight: 700;
+  color: var(--dark);
+}
+
+h1 {
+  font-size: 2.2rem;
+  line-height: 1.2;
+}
+
+/* Buttons */
+button {
+  border-radius: 8px;
+  border: none;
+  padding: 0.7em 1.4em;
+  font-size: 1rem;
+  font-weight: 500;
+  font-family: inherit;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+/* Primary button */
+button.primary {
+  background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+  color: white;
+}
+button.primary:hover {
+  background: linear-gradient(135deg, var(--primary-dark), #1d4ed8);
+  transform: translateY(-2px);
+}
+
+/* Secondary button */
+button.secondary {
+  background: #fff;
+  border: 1px solid #d1d5db;
+  color: var(--gray);
+}
+button.secondary:hover {
+  background: #f3f4f6;
+  transform: translateY(-2px);
+}
+
+/* Responsive typography */
+@media (max-width: 500px) {
+  h1 {
+    font-size: 1.8rem;
+  }
+  body {
+    padding: 1rem;
+  }
+}

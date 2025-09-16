@@ -1,0 +1,185 @@
+/* === Full Page Centering === */
+.auth-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  width: 100vw;
+  background: #f9fafb;
+  overflow: hidden;
+}
+
+/* === Card Layout === */
+.auth-card {
+  display: flex;
+  width: 950px;
+  height: 600px;
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.15);
+  overflow: hidden;
+}
+
+/* Left Section (Image) */
+.auth-left {
+  flex: 1;
+  background: #f3f4f6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.auth-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* image fixed to card size */
+}
+
+/* Right Section (Form) */
+.auth-right {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 2rem;
+  justify-content: space-between; /* brand top, form middle, links bottom */
+  align-items: center;
+  overflow-y: auto; /* scrolls if content does not fit */
+}
+
+/* Branding */
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.brand-logo {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+  mix-blend-mode: multiply; /* try: screen, overlay, soft-light */
+  opacity: 0.9; /* optional for softer effect */
+}
+
+
+.brand-name {
+  font-size: 28px;
+  font-weight: 700;
+  color: #1f2937;
+}
+
+/* Form Area */
+.form-content {
+  width: 100%;
+  max-width: 350px;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.form-welcome {
+  text-align: center;
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: #111827;
+}
+
+.form-desc {
+  text-align: center;
+  font-size: 14px;
+  color: #6b7280;
+  margin-bottom: 1.5rem;
+}
+
+/* Inputs */
+.form-group {
+  margin-bottom: 1rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #374151;
+  margin-bottom: 0.4rem;
+}
+
+.form-group input {
+  padding: 0.7rem;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.form-group input:focus {
+  border-color: #3b82f6;
+}
+
+/* Checkbox */
+.checkbox-group {
+  flex-direction: row;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+/* Button */
+.signin-btn {
+  width: 100%;
+  background-color: #3b82f6;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 0.75rem;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.signin-btn:hover:not(:disabled) {
+  background-color: #2563eb;
+}
+
+.signin-btn:disabled {
+  background-color: #9ca3af;
+  cursor: not-allowed;
+}
+
+/* Bottom Links */
+.bottom-links {
+  font-size: 14px;
+  margin-top: 1rem;
+  text-align: center;
+}
+
+.link-text {
+  cursor: pointer;
+  color: #3b82f6;
+  font-weight: 500;
+  text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .auth-card {
+    flex-direction: column;
+    width: 95%;
+    height: auto;
+  }
+
+  .auth-left {
+    height: 200px;
+    flex: unset;
+  }
+
+  .auth-right {
+    flex: unset;
+    padding: 1.5rem;
+    overflow-y: visible; /* no scroll needed in mobile */
+  }
+}
